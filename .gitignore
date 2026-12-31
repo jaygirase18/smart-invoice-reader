@@ -1,0 +1,35 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+venv/
+.venv/
+
+# Environment & secrets
+.env
+.env.*
+
+# Local database & runtime artifacts
+*.db
+*.sqlite
+*.sqlite3
+invoices.db
+parsed_receipt.json
+
+# Watcher / queue directories
+incoming_invoices/
+processed_invoices/
+failed_invoices/
+
+# Dataset & test samples (remove if you want to keep small samples)
+cord_100/
+sample_receipt.png
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
